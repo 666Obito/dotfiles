@@ -1,0 +1,10 @@
+# Custom color codes breakdown:
+# \[\e[1;90m\]    -> Bright gray
+# \u@\h:          -> Username@hostname with a colon
+# \[\e[38;5;29m\] -> Greenish-teal 256-color (index 29) for directory
+# \W              -> Current working directory (basename only)
+# \[\e[1;37m\]    -> Bright white
+# \$              -> Prompt symbol ($ for normal user, # for root)
+# \[\e[0m\]       -> Reset colors to default (with space at end)
+
+export PS1='\[\e[1;90m\]\u@\h:\[\e[38;5;29m\]\W\[\e[1;37m\]\$\[\e[0m\] '
